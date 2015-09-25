@@ -2,7 +2,7 @@ This wiki intends to give better inside of how to use the source files.
 
 At the moment, no input files are necessary. Simply write or modify a `mainXXX.cpp` under the src directory. Update mk script and run to create an executable for your CFD program. 
 
-Example: $$2^2$$
+Example: \[2^2\[
 ```C++    
     //CAVITY FLOW 
     auto dt = 0.01; 
