@@ -1,7 +1,7 @@
 This wiki intends to give better inside of how to use the source files.
 
 At the moment, no input files are necessary. Simply write or modify a `mainXXX.cpp` under the src directory. Update mk script and run to create an executable for your CFD program. 
-
+<math>pi=frac{3}{4} sqrt{3}+24 int_0^{1/4}{sqrt{x-x^2}dx}</math>
 Example: \[2^2\[
 ```C++    
     //CAVITY FLOW 
