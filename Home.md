@@ -2,6 +2,5 @@
 
 Most conservation equations have following operators:
 
-\begin{equation*}
-\frac{\partial u}{\partial t} + \frac{\partial^2 u}{\partial x^2} = 0 
-\end{equation*}
+
+$$\frac{\partial u}{\partial t} + \frac{\partial^2 u}{\partial x^2} = 0 $$
