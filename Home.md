@@ -3,6 +3,10 @@
 Most conservation equations have following operators:
 
 
-$$\frac{\partial u}{\partial t} + \frac{\partial^2 u}{\partial x^2} = 0 $$
-text $$2^2$$ \\\[2^2\\\]
+    a = 1;
+    b = 1; 
+    for i = 1:N
+    a = a+1
+    end
+
 
